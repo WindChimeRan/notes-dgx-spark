@@ -1,0 +1,41 @@
+# Keep the notes repo lightweight: text + small result files only.
+# Don't commit large/binary artifacts — link to paths under /home/ran/workspace instead.
+
+# model weights / tensors / checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+*.ckpt
+
+# arrays / datasets
+*.npy
+*.npz
+*.parquet
+*.arrow
+
+# archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# media / rendered
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.mp4
+
+# big / transient logs (keep short text logs by committing them explicitly if needed)
+*.log
+
+# python / os cruft
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
