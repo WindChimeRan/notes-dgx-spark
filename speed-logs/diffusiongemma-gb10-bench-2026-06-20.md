@@ -49,4 +49,4 @@ Key JSON fields: `output_throughput`, `total_token_throughput`, `median_tpot_ms`
 ## TODO / next run
 - [ ] Re-benchmark after optimization / upstream vLLM patches → record new commit hash + compare table.
 - [ ] Sweep higher concurrency (32/64) to find the throughput plateau (both models GPU-bound, not latency-bound here).
-- Raw JSONs + `run_bench.sh` for this run saved in `./data/`.
+- Raw JSONs + `run_bench.sh` for this run saved in `./diffusiongemma-gb10-bench-2026-06-20-data/`.
